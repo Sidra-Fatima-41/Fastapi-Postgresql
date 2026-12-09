@@ -1,4 +1,4 @@
-# FastAPI PostgreSQL Student Registrar
+# FastAPI PostgreSQL Student Register
 
 A full-stack student records application with a FastAPI backend, PostgreSQL database, and responsive web interface.
 
